@@ -203,7 +203,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#lb').classList.contai
  if(open==='gallery'){const lb=$('#lb').classList.contains('on');if(e.key==='ArrowDown'||e.key==='ArrowRight')lb?lbShow(li+1):gto(gnear()+1,true);if(e.key==='ArrowUp'||e.key==='ArrowLeft')lb?lbShow(li-1):gto(gnear()-1,true);if(e.key==='Enter'&&!lb)lbOpen(gnear())}});
 addEventListener('popstate',()=>{if(open)hide(true)});
 addEventListener('resize',()=>{if(open==='gallery')gl()});
-const TR=[{t:'Tender Violence',src:'music/01.mp3'},{t:'bonnie and clyde',src:'music/02.mp3'}];
+const TR=[{t:'Angel',src:'music/04.mp3'},{t:'diet Pepsi',src:'music/03.mp3'}];
 {const au=new Audio(),ip=$('#ip');au.preload='metadata';let ti=0,vol=store.get('vol',.5),shuf=false,rep=false,pm=false;au.volume=vol;
 const fm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 const ic=on=>{$('#pi').setAttribute('d',on?'M6 5h4v14H6zM14 5h4v14h-4z':'M8 5v14l11-7z');ip.classList.toggle('on',on)};
