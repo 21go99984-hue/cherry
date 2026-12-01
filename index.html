@@ -136,14 +136,14 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const store={get(k,d){try{const v=localStorage.getItem('ag_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ag_'+k,JSON.stringify(v))}catch(e){}}};
 let tto;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tto);tto=setTimeout(()=>t.classList.remove('on'),1800)}
 /* ===== 내용: 여기만 고치면 돼요 ===== */
-const ME={title:'brokenglasses',notes:['adult female','somebody oc x seong yuno, pair name 영성','triggers 사망 · 유혈 · 스톡홀름 증후군 · 폭력 및 살인 동조 · 포르노그래피 등 비윤리적 소재','only cbc']};
+const ME={title:'Eve',notes:['adult female','i love u oc x oc, pair name 사랑해','triggers 사망 · 유혈 · 스톡홀름 증후군 · 폭력 및 살인 동조 · 포르노그래피 등 비윤리적 소재','only cbc']};
 const LINKS=[{t:'kakaotalk',u:'#'},{t:'tistory',u:'#'},{t:'compend',u:'#'}];
-const CH=[[0,'Genesis','공적 사유로 만나게 된 둘, 지자체에서 운영하는 미술관의 리모델링을 전담하게 된다. 모던을 추구하는 이령과 감각을 추구하는 윤오는 처음부터 부딪히게 되고, 영원히 생기지 않을 것만 같은 교집합을 억지로 맞추어 보기까지 한다.'],[1,'Devotion','여기에 두 번째 챕터를 적어 주세요.'],[2,'Heresy','여기에 세 번째 챕터를 적어 주세요.'],[3,'Damnation','여기에 네 번째 챕터를 적어 주세요.']];
-const P=[{n:'이령',r:'oc',p:'모던을 추구하는 사람.'},{n:'윤오',r:'seong yuno',p:'감각을 추구하는 사람.'}];
-const D=['깨진 유리는 빛을 더 많이 모아요.','닿지 않아야 했던 것에 손을 뻗었다.','오늘도 기도는 닿지 않았다.'];
-const AU=[[0,'본편','AU 설명을 적어 주세요.'],[1,'AU','AU 설명을 적어 주세요.']];
+const CH=[[0,'제목','서사 내용'],[1,'제목','서사 내용'],[2,'제목','서사 내용'],[3,'제목','서사 내용']];
+const P=[{n:'Eve',r:'oc',p:'소갯말을 적어요'},{n:'Eve',r:'oc',p:'소갯말을 적어요'}];
+const D=['사랑해','좋아해','체리는 천사야'];
+const AU=[[0,'AU 제목','설명을 적어 주세요.'],[1,'AU 제목 2','설명을 적어 주세요.']];
 const GAL=[{src:'gallery/01.jpg',cap:'untitled 01',sub:'',year:'2026'},{src:'gallery/02.jpg',cap:'untitled 02',sub:'',year:'2026'},{src:'gallery/03.jpg',cap:'untitled 03',sub:'',year:'2026'},{src:'gallery/04.jpg',cap:'untitled 04',sub:'',year:'2026'}];/* cap=왼쪽 글, sub=오른쪽 글, year=오른쪽 위 작은 글 */
-/* ===== home 장식: 별 대신 작은 단검 십자, 클릭하면 깃털 ===== */
+/* ===== home 장식: 작은 단검 십자, 클릭하면 깃털 ===== */
 {const st=$('#stage');for(let i=0;i<14;i++){const e=document.createElement('i');e.className='tw dg';e.style.cssText=`--x:${Math.random()*96+2}%;--y:${Math.random()*90+4}%;--z:${5+Math.random()*6|0}px;--t:${3+Math.random()*4}s;--d:${-Math.random()*6}s`;st.append(e)}
 for(let i=0;i<9;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`left:${Math.random()*100}%;--dx:${Math.random()*80-40}px;animation-duration:${11+Math.random()*10}s;animation-delay:${-Math.random()*20}s`;document.body.append(p)}}
 addEventListener('pointerdown',e=>{const f=document.createElement('i');f.className='fe';f.style.cssText=`left:${e.clientX-6}px;top:${e.clientY-11}px;--r:${Math.random()*60-30}deg`;document.body.append(f);setTimeout(()=>f.remove(),1000)});
@@ -251,7 +251,7 @@ function writeForm(parent){
   const two=el('div','two'+(admin?' one':'')),nm=field('text','nm','이름',20);
   nm.value=admin?OWNER_NAME:store.get('gbname','');two.append(nm);
   let pw=null;if(!admin){pw=field('password','pw','비밀번호',30);pw.minLength=4;pw.autocomplete='new-password';two.append(pw)}
-  const body=field('textarea','body',parent?'답글 남기기':'령에게 사랑을 전하여 보세요',1000);
+  const body=field('textarea','body',parent?'답글 남기기':'이브에게 사랑을 전하여 보세요',1000);
   const foot=el('div','gfoot'),lab=el('label','gsec'),sec=el('input');sec.type='checkbox';lab.append(sec,'은밀하게 전하기');
   const act=el('span','act'),ok=el('button','',parent?'등록':'전송');ok.type='submit';
   if(parent)act.append(btn('취소',()=>f.remove()));
@@ -260,7 +260,7 @@ function writeForm(parent){
     if(!nm.value.trim()||!body.value.trim())throw new Error('이름과 내용을 적어 주세요.');
     await rpc('gb_post',{p_name:nm.value,p_pw:pw?pw.value:null,p_body:body.value,p_secret:sec.checked,p_parent:parent,p_admin:gbAdmin});
     if(!admin)store.set('gbname',nm.value.trim());
-    toast('령에게 사랑을 전하는 중...');
+    toast('이브에게 사랑을 전하는 중...');
     if(parent)await gbLoad(gbPage);else{drawWrite();await gbLoad(1)}
   })};
   return f;
