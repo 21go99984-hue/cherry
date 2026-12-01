@@ -169,7 +169,12 @@ html.tt,html.tt *{transition:background-color .6s,color .6s,border-color .6s,box
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap">
 <style>h1.ttl{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive;font-weight:400;font-size:48px;line-height:1.15;letter-spacing:0}
 #stk .sc h3{font-family:"Pinyon Script",var(--ser),cursive;font-weight:400;font-size:22px;line-height:1.2;letter-spacing:0;margin-bottom:4px}
-input[type=checkbox]{accent-color:var(--ac)}</style>
+input[type=checkbox]{accent-color:var(--ac)}
+/* 한 줄 받기 영역의 블러 제거 */
+#p-pair .wq::before{
+  display:none;
+}
+</style>
 </head><body>
 <main id="stage"><div id="moon"></div><div id="cross" class="m"></div><div id="orn" class="m"></div><div id="hero" class="m"></div><div id="fog"></div>
 <div id="logo" class="m"></div><div id="sub">frightened</div><div id="hint">TOUCH THE WINGS · TOUCH THE ANGEL</div>
@@ -182,7 +187,7 @@ input[type=checkbox]{accent-color:var(--ac)}</style>
 </main>
 <section class="pn" id="p-about"><i class="art" style="--i:var(--b_crest);--r:389/245;--h:92px;"></i><div class="hb"><button class="bk">‹ index</button></div><div class="gw"><div class="dbg" aria-hidden="true"></div><div class="in"><h1 class="ttl"><i class="mk dg"></i><span id="mt"></span></h1><div class="txt" id="me"></div><p class="lks" id="lks"></p><p class="tcap">*terms and conditions apply</p></div></div><div class="plate"><i style="--i:var(--b_sword);--r:442/1086;--h:300px;"></i><i style="--i:var(--b_script1);--r:428/563;--h:250px;"></i></div></section>
 <section class="pn" id="p-story"><i class="art" style="--i:var(--b_orn);--r:408/157;--h:64px;--c:#a3132e;"></i><div class="hb"><button class="bk">‹ index</button></div><div class="gw"><div class="dbg" aria-hidden="true"></div><div class="in" id="stk"></div></div><div class="plate"><i style="--i:var(--b_script2);--r:362/371;--h:200px;"></i><i style="--i:var(--b_flr);--r:187/510;--h:270px;--c:#a3132e;"></i></div></section>
-<section class="pn" id="p-pair"><i class="art fl" style="--i:var(--b_orn);--r:408/157;--h:64px;--c:#a3132e;"></i><div class="hb"><button class="bk">‹ index</button></div><div class="gw"><div class="dbg" aria-hidden="true"></div><div class="in"><h1 class="ttl">Pair</h1><div id="pcs"></div><div class="wq"><p id="dlg"></p><button class="tl" id="pt">한 줄 받기</button></div></div></div><div class="plate rt"><i style="--i:var(--b_angel);--r:560/805;--h:310px;"></i></div></section>
+<section class="pn" id="p-pair"><i class="art fl" style="--i:var(--b_orn);--r:408/157;--h:64px;--c:#a3132e;"></i><div class="hb"><button class="bk">‹ index</button></div><div class="gw"><div class="dbg" aria-hidden="true"></div><div class="in"><h1 class="ttl">Pair</h1><div id="pcs"></div><div class="wq"><p id="dlg"></p><button class="tl" id="pt">당신에게 내가</button></div></div></div><div class="plate rt"><i style="--i:var(--b_angel);--r:560/805;--h:310px;"></i></div></section>
 <section class="pn" id="p-au"><i class="art fl" style="--i:var(--b_crest);--r:389/245;--h:92px;--c:#a3132e;"></i><div class="hb"><button class="bk">‹ index</button></div><div class="gw"><div class="dbg" aria-hidden="true"></div><div class="in"><h1 class="ttl">Addict</h1><div class="tabs" id="tabs"></div><div id="auc"></div></div></div><div class="plate"><i class=wd style="--i:var(--b_orn);--r:408/157;"></i></div></section>
 <section class="pn" id="p-gallery"><div class="hb"><button class="bk">‹ index</button></div><div id="gst"></div><div id="gfr"><i></i><i></i><i></i><i></i></div><div class="gm" id="gml"></div><div class="gm" id="gmr"></div></section>
 <section class="pn" id="p-guestbook"><div class="hb"><button id="gbback">‹ index</button><button class="tl" id="gbadm">관리</button></div><div class="gw"><div class="dbg" aria-hidden="true"></div><div class="in"><div class="gbt"><h1 class="ttl" style="margin:0">Guestbook</h1><span id="gbc"></span></div><div id="gbas"></div><div id="gbw"></div><div id="gbl"></div><div id="gbp"></div></div></div><div class="plate"><i class=wd style="--i:var(--b_cherub);--r:907/525;"></i></div></section>
