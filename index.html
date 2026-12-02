@@ -330,7 +330,7 @@ async function busyRun(form,job){
 }
 
 /* 방명록 / 답글 폼 */
-function writeForm(parent){
+function writeForm(parent,secretDefault){
   const f=el('form','gform'),admin=gbAdmin!==null;
   const two=el('div','two'+(admin?' one':'')),nm=field('text','nm','이름',20);
   nm.value=admin?OWNER_NAME:store.get('gbname','');two.append(nm);
@@ -339,7 +339,8 @@ function writeForm(parent){
   const foot=el('div','gfoot'),lab=el('label','gsec'),sec=el('input');sec.type='checkbox';lab.append(sec,'은밀하게 전하기');
   const act=el('span','act'),ok=el('button','',parent?'등록':'전송');ok.type='submit';
   if(parent)act.append(btn('취소',()=>f.remove()));
-  act.append(ok);foot.append(...(parent?[act]:[lab,act]));f.append(two,body,foot);
+  act.append(ok);if(parent&&secretDefault)sec.checked=true;
+foot.append(lab,act);f.append(two,body,foot);
   f.onsubmit=e=>{e.preventDefault();busyRun(f,async()=>{
     if(!nm.value.trim()||!body.value.trim())throw new Error('이름과 내용을 적어 주세요.');
     await rpc('gb_post',{p_name:nm.value,p_pw:pw?pw.value:null,p_body:body.value,p_secret:sec.checked,p_parent:parent,p_admin:gbAdmin});
@@ -384,7 +385,7 @@ function entry(x,isReply){
     }
     slot.replaceChildren();
   }),'tb open'));
-  if(!isReply&&admin)acts.append(btn('답글',()=>slot.replaceChildren(writeForm(x.id))));
+  if(!isReply&&admin)acts.append(btn('답글',()=>slot.replaceChildren(writeForm(x.id,true))));
 
  
   if(x.is_owner?admin:!admin)acts.append(btn('수정',()=>{
