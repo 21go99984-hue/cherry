@@ -42,7 +42,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .in{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:26px 26px 0;opacity:0}.pn.on .in{opacity:1;transition:opacity .9s .35s}
 .ttl{font:600 24px/1.1 var(--ser);margin:0 0 34px;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
 .mk{width:10px;height:16px;background:var(--ac);flex:none}
-/* about: 줄·번호 없이, 폭과 간격을 제각각 */
 .txt p{margin:0 0 18px;color:var(--tx);max-width:22em;font-size:12px}
 .txt p:nth-child(1){font:500 15px/1.4 var(--ser);margin-bottom:10px}
 .txt p:nth-child(2){margin-left:14%;margin-bottom:34px}
@@ -66,17 +65,15 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .gfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--g);font-size:11px}.gsec{display:flex;gap:6px;align-items:center}.act{display:flex;gap:16px;margin-left:auto}.act button[type=submit]{color:var(--w)}.tb{color:var(--g);font-size:11px}.tb:hover{color:var(--ac)}
 .ge{padding:24px 0 4px}.gh{display:flex;gap:8px;align-items:baseline}.gh b{font:600 14px var(--ser)}.gh small{color:var(--g)}.gtx{font-size:12px;margin:6px 0;white-space:pre-wrap;word-break:break-word;color:var(--tx)}.gtx.lk{color:var(--g);font-style:italic}.gacts{display:flex;gap:16px}.gre{padding-left:16px;margin-top:8px}.gr{padding:8px 0}.gempty{color:var(--g)}
 
-/* 배경 장식: 모든 목록 뒤에 크게 깔리고, 글자 뒤에만 번진 블러가 들어가요 */
 .gw{position:relative}
 .dbg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 60px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(transparent,#000 60px,#000 calc(100% - 70px),transparent)}
 #gst>.dbg{inset:auto;left:0;top:0;width:100%;z-index:-1}
-/* 점묘(도트) 질감: 아래 두 줄을 지우면 매끈한 선으로 바뀌어요 */
 .gdc{position:absolute;background:var(--c,var(--w));opacity:var(--o,.3);-webkit-mask:var(--i) center/100% 100% no-repeat,radial-gradient(circle,#000 40%,transparent 48%) 0 0/3px 3px;-webkit-mask-composite:source-in;mask:var(--i) center/100% 100% no-repeat,radial-gradient(circle,#000 40%,transparent 48%) 0 0/3px 3px;mask-composite:intersect}
 .ge,.gempty,.txt p,.lks,.tabs,.sc,.pf,.wq,#auc,.ttl{position:relative}
 .ge::before,.gempty::before,.txt p::before,.lks::before,.tabs::before,.sc::before,.pf::before,.wq::before,#auc::before,.ttl::before,.gm::before{content:"";position:absolute;z-index:-1;inset:-8px -30px;pointer-events:none;background:var(--veil);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 24%,#000 76%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 24%,#000 76%,transparent);mask-composite:intersect}
 #gbp{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px;color:var(--g)}#gbp [aria-current]{color:var(--ac)}
 .gbt{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 20px}.gbt span{color:var(--g);font-size:11px}
-/* gallery: 세로 스크롤 · 가운데 사진만 선명, 위아래는 흐린 썸네일 */
+
 #p-gallery{overflow:hidden}#p-gallery .hb{position:absolute;left:0;right:0;z-index:6;background:none}
 #gst{--fw:min(58vw,340px);--fh:calc(var(--fw)*.75);position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior:contain}#gst::-webkit-scrollbar{display:none}
 #gst::before,#gst::after{content:"";display:block;height:calc(50vh - var(--fh)/2)}
@@ -92,7 +89,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 #lb{position:fixed;inset:0;z-index:80;background:#000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}#lb.on{opacity:1;visibility:visible;transition:opacity .3s}
 #lbc{width:100%;height:100%;display:grid;place-items:center;padding:60px 12px;overflow:auto}#lbc>div{max-width:100%;max-height:100%;display:grid;place-items:center}#lbc img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;transition:transform .3s}#lbc.z img{transform:scale(1.8)}#lbc .ph{width:min(80vw,420px);aspect-ratio:4/3}
 #lb button{position:absolute;font:300 30px/1 var(--ser);padding:8px 14px;color:var(--w)}#lbx{top:calc(10px + env(safe-area-inset-top,0px));right:6px}#lbp{left:4px;top:50%}#lbq{right:4px;top:50%}
-/* player: 알약형 BGM 플레이어 (왼쪽 휠 + 오른쪽 디스플레이) */
+
 #ip{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:90}
 #exp{width:46px;height:46px;border-radius:50%;background:linear-gradient(#f2f2f2,#c9c9c9);color:#777;display:grid;place-items:center;box-shadow:0 2px 16px #0009,inset 0 0 0 1px #fff8}#exp svg{width:16px;height:16px;fill:currentColor}#ip.on #exp{color:var(--ac)}
 #ip:not(.mini) #exp{display:none}#ip.mini .pb{display:none}
@@ -118,13 +115,13 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .nd[data-p="gallery"] { --x: 65%; }
 }
 
-/* ===== 라이트 모드 (포인트 컬러 #8c0f26 / #a3132e 는 그대로) ===== */
+/* ===== 라이트 모드 ===== */
 :root[data-theme=light]{--k:#fff;--w:#171214;--g:#6e686b;--tx:#2b2427;--ink:#1a1416;--gr:#7b7478;--stage:radial-gradient(110% 60% at 50% 108%,#8c0f2626 0%,#fff 45%,#fff 75%);--hbg:#ffffffd9;--veil:rgba(255,255,255,.9);--veil2:rgba(255,255,255,.6);--in:#f0f0f0;--in2:#e6e6e6;--mut:#9a9296;--mut2:#8f878b;--frame:#171214a0;--ph:#1712140d;--moon:#1712140f;--wg:linear-gradient(#2a2124,#6b6266);--hero:linear-gradient(180deg,#1a1416,#4a4146 65%,#8a8186);--om:.85;--line:#1712142e;color-scheme:light}
 #thm{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:14px;z-index:60;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--w);background:var(--veil2);box-shadow:inset 0 0 0 1px var(--line);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 #thm:hover{color:var(--ac)}#thm svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;grid-area:1/1}
 #thm .i-moon{display:none}:root[data-theme=light] #thm .i-sun{display:none}:root[data-theme=light] #thm .i-moon{display:block}
 #p-guestbook .hb{padding-right:58px}
-/* ===== 새 배경 장식 배치 (프로필·story·pair·AU·guestbook) ===== */
+
 .pn:not(#p-gallery) .art,.pn:not(#p-gallery) .plate{display:none}
 .dbg.cmp{-webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
 .gdc{opacity:calc(var(--o,.3)*var(--om,1));transform:scaleX(var(--fx,1))}
@@ -132,22 +129,22 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .gdc.sd{-webkit-mask:var(--i) center/100% 100% no-repeat;mask:var(--i) center/100% 100% no-repeat}
 .gw .in{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
 
-/* [수정] 배경 장식 이미지: 네 가장자리를 부드럽게 흐려서 잘린 선이 안 보이게 */
+
 .gdc{-webkit-mask:var(--i) center/100% 100% no-repeat,radial-gradient(circle,#000 40%,transparent 48%) 0 0/3px 3px,linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent) center/100% 100% no-repeat,linear-gradient(transparent,#000 12%,#000 84%,transparent) center/100% 100% no-repeat;-webkit-mask-composite:source-in;mask:var(--i) center/100% 100% no-repeat,radial-gradient(circle,#000 40%,transparent 48%) 0 0/3px 3px,linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent) center/100% 100% no-repeat,linear-gradient(transparent,#000 12%,#000 84%,transparent) center/100% 100% no-repeat;mask-composite:intersect}
 .gdc.sd{-webkit-mask:var(--i) center/100% 100% no-repeat,linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent) center/100% 100% no-repeat,linear-gradient(transparent,#000 12%,#000 84%,transparent) center/100% 100% no-repeat;-webkit-mask-composite:source-in;mask:var(--i) center/100% 100% no-repeat,linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent) center/100% 100% no-repeat,linear-gradient(transparent,#000 12%,#000 84%,transparent) center/100% 100% no-repeat;mask-composite:intersect}
-/* [수정] 블러: 제목·탭·설명 글자 길이만큼만 */
+
 .ttl,.tabs{width:fit-content;max-width:100%}
 #auc::before{content:none}
 #auc p{position:relative}
 #auc p::before{content:"";position:absolute;z-index:-1;inset:-8px -30px;pointer-events:none;background:var(--veil);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 24%,#000 76%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 24%,#000 76%,transparent);mask-composite:intersect}
 
-/* [수정] 블러 대신 모드 색(다크=검정, 라이트=흰색)으로 글자 뒤를 덮고, 글자 길이에 맞춤 */
+
 .ge::before,.gempty::before,.txt p::before,.lks::before,.tabs::before,.sc::before,.pf::before,.wq::before,#auc p::before,.ttl::before{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--veil);inset:-10px -32px}
 .ttl,.tabs{width:fit-content}
-/* [수정] story 글자 크기: 제목:본문 비율은 유지하고 전체를 작게, 긴 글도 오른쪽이 잘리지 않게 */
+
 #stk .sc h3{font-size:22px;margin-bottom:4px}
 #stk .sc p{font-size:9.5px;line-height:1.8;overflow-wrap:anywhere;word-break:keep-all}
-/* [수정] 본문(스토리·방명록·페어·소개·AU) 블러: 글자 길이와 상관없이 고정 폭으로, 가장자리는 부드럽게 번지는 진짜 블러 */
+
 .sc,.pf{width:min(100%,380px)}
 .wq,.ge,.gempty,.lks,.txt p,#auc p{width:auto}
 .sc::before,.pf::before,.wq::before,.ge::before,.gempty::before,.txt p::before,.lks::before,#auc p::before{
@@ -162,7 +159,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 :root[data-theme=light]{--veilb:rgba(255,255,255,.6)}
 @media(max-width:482px){.pf:nth-child(2){margin-left:0}.sc{width:calc(100% - clamp(28px,14vw,64px))}.sc:nth-child(even){margin-left:clamp(28px,14vw,64px)}}
 
-/* [수정] 다크·라이트 전환 애니메이션: 버튼 위치에서 원이 퍼지며 바뀌어요 (미지원 브라우저는 부드러운 색 전환) */
+
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 ::view-transition-old(root){z-index:1}::view-transition-new(root){z-index:2}
 html.tt,html.tt *{transition:background-color .6s,color .6s,border-color .6s,box-shadow .6s!important}
@@ -170,20 +167,20 @@ html.tt,html.tt *{transition:background-color .6s,color .6s,border-color .6s,box
 <style>h1.ttl{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive;font-weight:400;font-size:48px;line-height:1.15;letter-spacing:0}
 #stk .sc h3{font-family:"Pinyon Script",var(--ser),cursive;font-weight:400;font-size:22px;line-height:1.2;letter-spacing:0;margin-bottom:4px}
 input[type=checkbox]{accent-color:var(--ac)}
-/* 한 줄 받기 영역의 블러 제거 */
+
 #p-pair .wq::before{
   display:none;
 }
-/* [수정] story: 간격 절반, 카드·글자 확대 */
+
 #stk .sc{margin-bottom:34px;padding:0;width:min(100%,430px);min-height:96px}
 #stk .sc::before{inset:-10px -18px;-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px)}
 #stk .sc h3{font-size:27px;margin-bottom:6px}
 #stk .sc p{font-size:11.5px;line-height:1.8}
 @media(max-width:482px){#stk .sc{width:calc(100% - clamp(14px,7vw,32px))}#stk .sc:nth-child(even){margin-left:clamp(14px,7vw,32px)}}
-/* [수정] 프로필 링크 블러: 링크 글자 둘레에만 맞춰 튀어나오지 않게 */
+
 #p-about .lks{width:fit-content;max-width:100%}
 #p-about .lks::before{inset:-10px -18px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-/* [수정] pair: 한 줄 문장과 버튼 간격 좁히기 */
+
 #p-pair .wq p{min-height:1.7em;margin-bottom:2px}
 </style>
 </head><body>
@@ -213,7 +210,7 @@ input[type=checkbox]{accent-color:var(--ac)}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const store={get(k,d){try{const v=localStorage.getItem('ag_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ag_'+k,JSON.stringify(v))}catch(e){}}};
 let tto;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tto);tto=setTimeout(()=>t.classList.remove('on'),1800)}
-/* ===== 내용: 여기만 고치면 돼요 ===== */
+/* 내용 수정 시 여기만 고치기 */
 const ME={title:'Eve',notes:['adult female','i love u oc x oc, pair name 사랑해','triggers 사망 · 유혈 · 스톡홀름 증후군 · 폭력 및 살인 동조 · 포르노그래피 등 비윤리적 소재']};
 const LINKS=[{t:'kakaotalk',u:'#'},{t:'tistory',u:'#'},{t:'compend',u:'#'}];
 const CH=[[0,'Genesis','공적 사유로 만나게 된 둘, 지자체에서 운영하는 미술관의 리모델링을 전담하게 된다. 모던을 추구하는 이령과 감각을 추구하는 윤오는 처음부터 부딪히게 되고, 영원히 생기지 않을 것만 같은 교집합을 억지로 맞추어 보기까지 한다.'],[1,'Devotion','새 미술관의 뼈대조차 짓지 못한 부지에서 두 사람이 마주하게 된다. 여성 관계자를 죽인 뒤 처리하는 윤오 뒤에서 인기척이 들린다. 여긴 땅이 물러서 들킬 게 뻔해요. 윤오는 방황하던 삶 속 유일한 쾌락이었던 살인 앞에서 누구보다 초연한 여자를 목도한다.'],[2,'Heresy','세상에 나와 그 흔한 어미의 품에도 안겨 보지 못한 윤오는 난생 처음으로 누군가의 품에 안겨 조건 없는 보살핌을 받는다. 욕조가 새빨갛게 물들어도 무어라 하지 않는 여자, 그에 대적하고 싶은 남자. 허나 윤오는 골백 번 수화물 캐리어 안 죽은 여자를 넣어 와도 잘만 토막 내는 이령의 모습에 점차 의지하게 된다. 당신이 내 엄마였다면 얼마나 좋았을까.'],[3,'Damnation','마침내, 정처 없이 떠돌던 노마드 신세를 청산한 윤오는 이령의 집에 똬리를 튼다. 서로 가진 비밀이 많으면 돈독해진다는 말을 맹신하지는 않지만, 우리 사이엔 규격이 없지. 잘만 맞물려. 난 당신이 뒤늦은 사춘기여도 좋아요. 우리의 최후는 그다지 행복하지 않을 테지만, 나 당신이 살아 있으니까 산다. 이령의 품에 한껏 몸을 접은 윤오가 숨을 쉰다. 유아도 아닌 영아처럼 구는 남자야, 난 죽어도 너와 함께 있을 거야. 알겠죠?']];
@@ -221,14 +218,15 @@ const P=[{n:'Eve',r:'oc',p:'유명 건축가인 아버지와 시인 어머니 �
 const D=['사랑해','좋아해','체리는 천사야'];
 const AU=[[0,'AU 제목','부모의 관심 밖에서 자란 고아이자 유명 건축 사무소 산하의 무명 건축가. 기저에 애정받고 싶음이 깔려 있지만, 잘못된 방법으로 발산해 살인과 폭력을 동반하게 된다. 심장에 구멍이 뚫린 것처럼 늘 공허한 사람, 유년 시절에 채워지지 못한 헤픈 마음을 안고 산다.'],[1,'AU 제목 2','부모의 관심 밖에서 자란 고아이자 유명 건축 사무소 산하의 무명 건축가. 기저에 애정받고 싶음이 깔려 있지만, 잘못된 방법으로 발산해 살인과 폭력을 동반하게 된다. 심장에 구멍이 뚫린 것처럼 늘 공허한 사람, 유년 시절에 채워지지 못한 헤픈 마음을 안고 산다.']];
 const GAL=[{src:'gallery/01.jpg',cap:'untitled 01',sub:'',year:'2026'},{src:'gallery/02.jpg',cap:'untitled 02',sub:'',year:'2026'},{src:'gallery/03.jpg',cap:'untitled 03',sub:'',year:'2026'},{src:'gallery/04.jpg',cap:'untitled 04',sub:'',year:'2026'}];/* cap=왼쪽 글, sub=오른쪽 글, year=오른쪽 위 작은 글 */
-/* ===== home 장식: 작은 단검 십자, 클릭하면 깃털 ===== */
+/* 내용 수정 시 여기까지만 고치기 */
+
 {const st=$('#stage');for(let i=0;i<14;i++){const e=document.createElement('i');e.className='tw dg';e.style.cssText=`--x:${Math.random()*96+2}%;--y:${Math.random()*90+4}%;--z:${5+Math.random()*6|0}px;--t:${3+Math.random()*4}s;--d:${-Math.random()*6}s`;st.append(e)}
 for(let i=0;i<9;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`left:${Math.random()*100}%;--dx:${Math.random()*80-40}px;animation-duration:${11+Math.random()*10}s;animation-delay:${-Math.random()*20}s`;document.body.append(p)}}
 addEventListener('pointerdown',e=>{const f=document.createElement('i');f.className='fe';f.style.cssText=`left:${e.clientX-6}px;top:${e.clientY-11}px;--r:${Math.random()*60-30}deg`;document.body.append(f);setTimeout(()=>f.remove(),1000)});
 /* about */
 $('#mt').textContent=ME.title;$('#me').innerHTML=ME.notes.map(n=>`<p>${n}</p>`).join('');
 $('#lks').innerHTML=LINKS.map(l=>`<a href="${l.u}" target="_blank" rel="noopener">${l.t}</a>`).join('');
-/* story: 번호·테두리 없는 스크롤 페이지 */
+
 $('#stk').innerHTML=CH.map(c=>`<article class="sc"><h3>${c[1]}</h3><p>${c[2]}</p></article>`).join('');
 {const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{root:$('#p-story'),threshold:.12});$$('.sc').forEach(e=>io.observe(e))}
 /* pair */
@@ -240,7 +238,7 @@ $('#pt').onclick=()=>{let i;do{i=Math.floor(Math.random()*D.length)}while(i===ld
 function pick(i,anim){cur=i;bs.forEach((b,k)=>b.classList.toggle('on',k===i));ac.innerHTML=`<p>${AU[i][2]}</p>`;if(anim){ac.classList.remove('sw');void ac.offsetWidth;ac.classList.add('sw')}}
 bs.forEach((b,i)=>b.onclick=()=>pick(i,1));pick(0,0);
 let sx=null;ac.addEventListener('pointerdown',e=>sx=e.clientX);ac.addEventListener('pointerup',e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>50)pick(Math.max(0,Math.min(AU.length-1,cur+(d<0?1:-1))),1)})}
-/* gallery: 브라우저 기본 스크롤(관성)+스냅이라 자연스럽고, 사진은 항상 정중앙에 멈춰요 */
+
 const ART=['--w_big','--w_cross','--s_l','--w_l'],N=GAL.length,gs=$('#gst');
 const gi=GAL.map((g,i)=>{const d=document.createElement('div');d.className='gi';d.innerHTML=`<div class="ph"><i style="--i:var(${ART[i%4]})"></i></div>`;const im=new Image();im.draggable=false;im.alt=g.cap||'';im.onload=()=>d.replaceChildren(im);im.src=g.src;gs.insertBefore(d,null);return d});
 let gc=-1,gmv=0,gtick=0;const z2=n=>String(n).padStart(2,'0');
@@ -294,7 +292,8 @@ $('#mn').onclick=()=>{pm=true;ip.classList.add('mini')};$('#exp').onclick=()=>{p
 window.ipAuto=m=>{if(m)ip.classList.add('mini');else if(!pm)ip.classList.remove('mini')};
 $('#tt').textContent=TR[0].t;{const t=$('.tt');requestAnimationFrame(()=>t.classList.toggle('mq',$('#tt').offsetWidth>t.clientWidth))}}
 window.ipAuto=()=>{};
-/* ===== guestbook (원본 Supabase 연결 그대로) ===== */
+  
+/* ===== guestbook ===== */
 const SB_URL='https://znmppzbubkvbusabizeo.supabase.co';
 const SB_KEY='sb_publishable_WMx4OVR8YU3A9O5eHvTmaw_80cQUPLT';   // 예: 'sb_publishable_...'
 const OWNER_NAME='brokenglasses';
@@ -323,7 +322,7 @@ async function busyRun(form,job){
   try{await job()}catch(e){toast(e.message)}finally{b.disabled=false}
 }
 
-/* 글쓰기 / 답글 폼 (답글은 주인장 로그인 상태에서만 열려요) */
+/* 방명록 / 답글 폼 */
 function writeForm(parent){
   const f=el('form','gform'),admin=gbAdmin!==null;
   const two=el('div','two'+(admin?' one':'')),nm=field('text','nm','이름',20);
@@ -345,7 +344,7 @@ function writeForm(parent){
 }
 function drawWrite(){$('#gbw').replaceChildren(writeForm(null))}
 
-/* 비밀번호 한 줄 확인 */
+
 function askPw(slot,label,run){
   const f=el('form','gform'),pw=field('password','pw','비밀번호',200);pw.autocomplete='off';
   const foot=el('div','gfoot'),act=el('span','act'),ok=el('button','',label);ok.type='submit';
@@ -380,7 +379,7 @@ function entry(x,isReply){
   }),'tb open'));
   if(!isReply&&admin)acts.append(btn('답글',()=>slot.replaceChildren(writeForm(x.id))));
 
-  /* 수정: 주인장 글은 주인장만, 방문자 글은 글쓴이 비밀번호로만 */
+ 
   if(x.is_owner?admin:!admin)acts.append(btn('수정',()=>{
     const go=async pw=>{
       const d=await rpc('gb_reveal',{p_id:x.id,p_pw:pw});
@@ -388,7 +387,7 @@ function entry(x,isReply){
     };
     if(admin)go(gbAdmin).catch(e=>toast(e.message));else askPw(slot,'확인',go);
   }));
-  /* 삭제: 글 비밀번호, 주인장은 전부 가능 */
+
   if(!x.is_owner||admin)acts.append(btn('삭제',()=>{
     const del=async pw=>{await rpc('gb_delete',{p_id:x.id,p_pw:pw});toast('삭제했어요');await gbLoad(gbPage)};
     if(admin){if(confirm('이 글을 삭제할까요?'+(isReply?'':' 답글도 함께 지워져요.')))del(gbAdmin).catch(e=>toast(e.message))}
@@ -424,7 +423,7 @@ async function gbLoad(page){
   }
 }
 
-/* 주인장 모드 (비밀번호는 저장하지 않아요. 새로고침하면 해제) */
+/* 주인장 모드 */
 $('#gbadm').onclick=()=>{
   if(gbAdmin!==null){gbAdmin=null;$('#gbadm').textContent='관리';drawWrite();$('#gbl').replaceChildren();gbLoad(gbPage);toast('관리 모드를 껐어요');return}
   askPw($('#gbas'),'로그인',async pw=>{
@@ -451,13 +450,10 @@ function decoFill(bg,W,H,y,seed){
   }
   bg.replaceChildren(fr);
 }
-/* 일반 패널(프로필·story·pair·AU·guestbook): 참고 사진 두 장의 배치를 그대로 옮긴 구성 */
-/* 항목: [이미지, 가로위치, 세로위치, 폭, 가로세로비, 색(r=빨강·w=흰·g=회색), 점묘(1/0), 진하기]  — 위치·폭은 화면 폭/한 화면 높이 기준 비율이에요 */
 const LAY={
  A:[['b_sword',-.03,.06,.5,442/1086,'r',0,.95],['g_ink',.12,.25,1,806/574,'w',0,.6],['g_wing',-.03,.76,.78,709/315,'g',0,.7]],
  B:[['g_sk',.38,0,.62,640/1138,'w',1,.7],['g_scr',-.04,.42,.72,742/998,'g',1,.8],['b_flr',.76,.6,.28,187/510,'r',1,.95]]
 };
-/* 패널별: [첫 화면 구성, 좌우 반전(1이면 반전)] — 스크롤이 길어지면 반대 구성이 이어서 반복돼요 */
 const PAN={'p-about':['A',0],'p-story':['B',0],'p-pair':['A',1],'p-au':['B',1],'p-guestbook':['A',0]};
 function compose(bg,W,H,first,mir){
  const key=W+'x'+H;if(!W||bg.dataset.k===key)return;bg.dataset.k=key;
@@ -483,7 +479,7 @@ $$('.pn .dbg').forEach(bg=>{
  };
  new ResizeObserver(()=>requestAnimationFrame(go)).observe(wr);addEventListener('resize',()=>{bg.dataset.k='';go()});
 });
-/* 라이트 · 다크 전환 */
+
 {const r=document.documentElement,b=$('#thm'),mt=$('meta[name=theme-color]');
  const ap=t=>{r.dataset.theme=t;mt.content=t==='light'?'#ffffff':'#050505';b.setAttribute('aria-pressed',t==='light')};
  ap('dark');b.onclick=()=>{const t=r.dataset.theme==='light'?'dark':'light',sw=()=>{ap(t);store.set('theme',t)};
@@ -491,8 +487,8 @@ $$('.pn .dbg').forEach(bg=>{
   const q=b.getBoundingClientRect(),x=q.left+q.width/2,y=q.top+q.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
   const vt=document.startViewTransition(sw);
   vt.ready.then(()=>r.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${R}px at ${x}px ${y}px)`]},{duration:700,easing:'cubic-bezier(.65,0,.2,1)',pseudoElement:'::view-transition-new(root)'})).catch(()=>{})}}
-/* gallery: 스크롤 영역 안에 깔아서 사진과 같이 움직여요 */
-{const bg=document.createElement('div');bg.className='dbg';bg.setAttribute('aria-hidden','true');gs.append(bg);
+
+  {const bg=document.createElement('div');bg.className='dbg';bg.setAttribute('aria-hidden','true');gs.append(bg);
  const go=()=>{bg.style.height='0';const H=gs.scrollHeight;bg.style.height=H+'px';decoFill(bg,gs.clientWidth,H,50,31)};
  new ResizeObserver(()=>requestAnimationFrame(go)).observe(gs);setTimeout(go,300)}
 </script></body></html>
