@@ -107,13 +107,20 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 #tc{font-variant-numeric:tabular-nums;color:#74606a;font-size:11px;letter-spacing:.04em}
 #mn{position:absolute;right:-4px;top:-8px;width:18px;height:18px;border-radius:50%;background:#000a;color:#fff;font-size:11px;line-height:1;display:grid;place-items:center}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-@media (min-width: 701px) {
-  .nd[data-p="story"] { --x: 35%; }
-  .nd[data-p="guestbook"] { --x: 50%; }
-  .nd[data-p="pair"] { --x: 65%; }
-  .nd[data-p="au"] { --x: 35%; }
-  .nd[data-p="gallery"] { --x: 65%; }
+@media (max-width: 700px) {
+  /* 모바일: 게스트북 날개를 천사 머리 위로 올림 (천사 상단 기준, 문구 아래 최소 높이 유지) */
+  .nd[data-p="guestbook"] { --y: max(168px, calc(85% - min(70vw,310px)*810/563 - 40px)) !important; }
 }
+@media (min-width: 701px) {
+  /* PC: 날개를 천사(중앙) 바로 옆에 붙임. 인라인 --x/--y 보다 우선하도록 !important */
+  .nd[data-p="story"]   { --x: calc(50% - 215px) !important; }
+  .nd[data-p="au"]      { --x: calc(50% - 205px) !important; }
+  .nd[data-p="pair"]    { --x: calc(50% + 215px) !important; }
+  .nd[data-p="gallery"] { --x: calc(50% + 205px) !important; }
+  /* 게스트북: 천사 머리 위로 올림 (천사 상단 기준) */
+  .nd[data-p="guestbook"] { --x: 50% !important; --y: max(188px, calc(85% - min(70vw,310px)*810/563 - 52px)) !important; }
+}
+
 
 /* ===== 라이트 모드 ===== */
 :root[data-theme=light]{--k:#fff;--w:#171214;--g:#6e686b;--tx:#2b2427;--ink:#1a1416;--gr:#7b7478;--stage:radial-gradient(110% 60% at 50% 108%,#8c0f2626 0%,#fff 45%,#fff 75%);--hbg:#ffffffd9;--veil:rgba(255,255,255,.9);--veil2:rgba(255,255,255,.6);--in:#f0f0f0;--in2:#e6e6e6;--mut:#9a9296;--mut2:#8f878b;--frame:#171214a0;--ph:#1712140d;--moon:#1712140f;--wg:linear-gradient(#2a2124,#6b6266);--hero:linear-gradient(180deg,#1a1416,#4a4146 65%,#8a8186);--om:.85;--line:#1712142e;color-scheme:light}
